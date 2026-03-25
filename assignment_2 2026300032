@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Introduction Letter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        .letter {
+            max-width: 700px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="letter">
+    <p>Dear Professor,</p>
+
+    <p>
+        My name is Khyam Prasad Bashyal, and I am a first-year student currently enrolled 
+        in the Computer Engineering program. I am writing to formally introduce myself 
+        as a student in your course.
+    </p>
+
+    <p>
+        I chose to pursue Computer Engineering due to a long-standing fascination with 
+        the architecture of software systems and the transformative impact of digital 
+        technologies on modern society. I am highly motivated to refine my technical 
+        proficiency and gain a comprehensive understanding of the methodologies involved 
+        in developing robust websites and software applications. I am particularly eager 
+        to cultivate practical skills that integrate the technical rigor of computer 
+        science with its creative potential.
+    </p>
+
+    <p>
+        Through this curriculum, I aim to establish a rigorous foundation in web 
+        development. I look forward to enhancing my knowledge through your instruction, 
+        academic guidance, and hands-on laboratory work.
+    </p>
+
+    <p>
+        Thank you for your time and for the opportunity to learn under your mentorship. 
+        I look forward to a productive semester.
+    </p>
+
+    <br>
+
+    <p>Sincerely,</p>
+    <p><strong>Khyam Prasad Bashyal</strong></p>
+    <p>Student ID: 2026300032</p>
+    <p>Undergraduate, Computer Engineering</p>
+</div>
+
+</body>
+</html>
